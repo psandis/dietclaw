@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-08
+
+### Changed
+
+- Updated dependencies to their latest versions: better-sqlite3 13.0.3 to 13.2.0, commander 15.0.0 to 15.1.0, oxc-parser 0.153.0 to 0.161.0, semver 7.8.5 to 7.8.6, @biomejs/biome 2.5.15 to 2.6.10, @types/node 26.6.5 to 26.6.11, vite 8.3.4 to 8.4.1, vitest 5.0.3 to 5.1.2. No known vulnerabilities (`pnpm audit`).
+- The schema address in `biome.json` points to Biome 2.6.10.
+
 ## [0.3.1] - 2026-10-11
 
 ### Fixed
